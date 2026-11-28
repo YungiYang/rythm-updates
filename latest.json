@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.8/Rythm.apk",
-  "sha256": "9a95c7ca675a778fbbe999af6df3a1a66047788ee9ada8290563cb53bfeb5904",
-  "releaseNotes": "Улучшено распознавание конкретных продуктов; камера работает в приложении."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.9/Rythm.apk",
+  "sha256": "82ba8f47baf41a4bcbbb2befa78ea79f14a8ea23bcf0809e2263460d8abe443d",
+  "releaseNotes": "Добавлен статус проверки и загрузки Gemini Nano, таймауты больше не оставляют экран оценки в вечном ожидании."
 }
