@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.9/Rythm.apk",
-  "sha256": "82ba8f47baf41a4bcbbb2befa78ea79f14a8ea23bcf0809e2263460d8abe443d",
-  "releaseNotes": "Добавлен статус проверки и загрузки Gemini Nano, таймауты больше не оставляют экран оценки в вечном ожидании."
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.10/Rythm.apk",
+  "sha256": "86d76ff019957c866c4fe87b1bf29681bc37452ac560bbcd915a3a0bda362998",
+  "releaseNotes": "Возвращён прежний анализ фото через Gemini Flash: распознавание продуктов и расчёт состава по сохранённому API-ключу. Сохранилось пояснение для скрытых ингредиентов."
 }
