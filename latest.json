@@ -1,0 +1,8 @@
+{
+  "packageName": "app.rythm.mobile",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.2/Rythm.apk",
+  "sha256": "d7c23b4322113cc840cf539a0d22e9d4ad691c07ace8e9fc5594d97b9fe30667",
+  "releaseNotes": "Встроенная проверка обновлений. Русская и английская версии интерфейса."
+}
