@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.3/Rythm.apk",
-  "sha256": "ee4f4dd376f2a766fa6a9f403f50bf753c81a7fd135976ae36a3f17077666881",
-  "releaseNotes": "Ссылка на источник обновлений уже задана в приложении."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.4/Rythm.apk",
+  "sha256": "264711b89aeb6766fb7917c1dd5d88b7460a78a7696af632d392125d1ade7632",
+  "releaseNotes": "Понятный пошаговый выбор фото и пояснение Gemini о скрытых ингредиентах."
 }
