@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.7/Rythm.apk",
-  "sha256": "04901a2b1fe58194f4566e7e41f0bf0c3a86cd748ff64926aa7d2b3fa8da9c12",
-  "releaseNotes": "Подсчёт еды по фото через Gemini Nano без API-ключа на поддерживаемых Android-телефонах."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.8/Rythm.apk",
+  "sha256": "9a95c7ca675a778fbbe999af6df3a1a66047788ee9ada8290563cb53bfeb5904",
+  "releaseNotes": "Улучшено распознавание конкретных продуктов; камера работает в приложении."
 }
