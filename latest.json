@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.4/Rythm.apk",
-  "sha256": "264711b89aeb6766fb7917c1dd5d88b7460a78a7696af632d392125d1ade7632",
-  "releaseNotes": "Понятный пошаговый выбор фото и пояснение Gemini о скрытых ингредиентах."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.5/Rythm.apk",
+  "sha256": "56ffaf7d3f3b511d35c9a5aa9fff447aefbe38b70fba67ce96ab772a36b5ea67",
+  "releaseNotes": "Добавлена кнопка камеры прямо в форме добавления еды."
 }
