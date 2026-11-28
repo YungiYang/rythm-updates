@@ -1,8 +1,8 @@
 {
   "packageName": "app.rythm.mobile",
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.5/Rythm.apk",
-  "sha256": "56ffaf7d3f3b511d35c9a5aa9fff447aefbe38b70fba67ce96ab772a36b5ea67",
-  "releaseNotes": "Добавлена кнопка камеры прямо в форме добавления еды."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/YungiYang/rythm-updates/releases/download/v1.6/Rythm.apk",
+  "sha256": "6f5fde74b08cf0b6344e80a20887746eeef82b96926707bab54af9dca51ad4a5",
+  "releaseNotes": "Русские подписи в форме еды и понятный индикатор точности оценки."
 }
